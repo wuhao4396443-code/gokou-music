@@ -21,8 +21,8 @@ function highlightNavLink() {
   document.querySelectorAll('.nav-link').forEach(link => {
     const href = link.getAttribute('href');
     if (href === currentPath) {
-      link.classList.add('text-white');
-      link.classList.remove('text-gray-300');
+      link.classList.add('text-indigo-600', 'font-semibold');
+      link.classList.remove('text-gray-500');
     }
   });
 }
