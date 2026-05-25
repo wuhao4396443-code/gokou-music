@@ -1,0 +1,38 @@
+<nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+  <canvas id="nav-waveform" class="absolute bottom-0 left-0 w-full" style="height:5px;pointer-events:none;" aria-hidden="true"></canvas>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-2 group">
+        <span class="text-xl font-bold tracking-tight text-gray-900">
+          Gokou
+        </span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <div class="hidden md:flex items-center space-x-1">
+        <a href="index.html" class="nav-link text-gray-500 hover:text-gray-900 px-4 py-2 rounded-lg text-sm font-medium transition-colors tracking-wider">首页</a>
+        <a href="portfolio.html" class="nav-link text-gray-500 hover:text-gray-900 px-4 py-2 rounded-lg text-sm font-medium transition-colors tracking-wider">作品集</a>
+        <a href="about.html" class="nav-link text-gray-500 hover:text-gray-900 px-4 py-2 rounded-lg text-sm font-medium transition-colors tracking-wider">关于我</a>
+        <a href="about.html#contact" class="ml-4 px-5 py-2 bg-indigo-600 hover:bg-indigo-500 rounded-lg text-white text-sm font-medium transition-all hover:shadow-lg hover:shadow-indigo-600/25 tracking-wider">联系我</a>
+      </div>
+
+      <!-- Mobile Hamburger -->
+      <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg text-gray-500 hover:text-gray-900 hover:bg-gray-100 transition-colors" aria-label="Toggle menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="mobile-menu md:hidden border-t border-gray-100">
+    <div class="px-4 py-3 space-y-1 bg-white/95 backdrop-blur-md">
+      <a href="index.html" class="nav-link block px-4 py-2.5 rounded-lg text-gray-600 hover:text-gray-900 hover:bg-gray-50 text-sm font-medium transition-colors tracking-wider">首页</a>
+      <a href="portfolio.html" class="nav-link block px-4 py-2.5 rounded-lg text-gray-600 hover:text-gray-900 hover:bg-gray-50 text-sm font-medium transition-colors tracking-wider">作品集</a>
+      <a href="about.html" class="nav-link block px-4 py-2.5 rounded-lg text-gray-600 hover:text-gray-900 hover:bg-gray-50 text-sm font-medium transition-colors tracking-wider">关于我</a>
+      <a href="about.html#contact" class="block px-4 py-2.5 rounded-lg text-indigo-600 hover:text-indigo-500 text-sm font-medium transition-colors tracking-wider">联系我</a>
+    </div>
+  </div>
+</nav>
